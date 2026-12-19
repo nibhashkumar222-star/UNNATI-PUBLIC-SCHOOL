@@ -1,0 +1,6 @@
+{
+  "name": "Unnati Public School",
+  "description": "English Medium School (Play Group to Class 5, CBSE Pattern) at Balwahat, Balwahat Chowk, By Pass Road, Saharsa, Bihar. Better Education Begins in Childhood.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
